@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terraria Wiki Search</title>
+    <style>
+        /* Fundo escuro simulando o clima de Terraria */
+        body {
+            background-color: #1a1c23;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* Container da pesquisa */
+        .search-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        /* O campo de texto (Input) */
+        .terraria-search {
+            /* Largura e altura proporcionais ao tamanho da espada */
+            width: 450px;
+            height: 64px;
+            
+            /* Remove as bordas padrão do navegador */
+            border: none;
+            outline: none;
+            background: transparent;
+            
+            /* Imagem de fundo (Substitua pelo link da sua pixel art quando criar) */
+            background-image: url('https://ibb.co');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            
+            /* CRUCIAL PARA PIXEL ART: impede que o navegador borre os pixels */
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+
+            /* Configuração do texto dentro da espada */
+            color: #5bf8a7; /* Verde brilhante combinando com a Terra Blade */
+            font-size: 18px;
+            font-weight: bold;
+            text-shadow: 2px 2px 0px #0b261a; /* Sombra pixelada no texto */
+            
+            /* Empurra o texto para a direita para não digitar em cima do cabo */
+            padding-left: 110px; 
+            padding-right: 40px;
+            box-sizing: border-box;
+        }
+
+        /* Placeholder (Texto de dica que some ao digitar) */
+        .terraria-search::placeholder {
+            color: #2d7a54;
+            text-shadow: none;
+        }
+
+        /* Efeito visual opcional quando o jogador clica para digitar */
+        .terraria-search:focus {
+            filter: drop-shadow(0 0 8px rgba(91, 248, 167, 0.6));
+            transition: filter 0.2s ease;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="search-container">
+        <input type="text" class="terraria-search" placeholder="Pesquisar itens, NPCs, bosses...">
+    </div>
+
+</body>
+</html>
